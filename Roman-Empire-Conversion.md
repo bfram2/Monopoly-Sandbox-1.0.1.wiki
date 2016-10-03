@@ -98,7 +98,7 @@ Railroads [7, 15] ($200 buy, $100 mortgaged, $25 rent [2 roads: $50, 3 roads: $1
 
 1 Free Parking = Free Local Market (Nundinae) Trade [2]
 
-1 Go to Jail = Become a Carcer (Go to the Area); (Alternative: Become a Publica Vincula) [6] 
+1 Go to Jail = Become a Carcer (Go to the Arena); (Alternative: Become a Publica Vincula) [6] 
 
 
 **Board Pieces**
@@ -117,7 +117,7 @@ Pantheon (hotels) [14]
 
 •	2x Advance to the nearest Via. If UNOWNED, you may buy it from the Bank. If OWNED, pay owner twice the rental to which they are otherwise entitled.
 
-•	Gain a favor with a Senator, get out of the Gladiatorial Area for free. This card may be kept until needed or traded.
+•	Gain a favor with a Senator, get out of the Gladiatorial Arena for free. This card may be kept until needed or traded.
 
 •	Advance to the nearest Utility. If UNOWNED, you may buy it from the Bank. If OWNED, throw dice and pay owner a total ten times amount thrown.
 
@@ -175,7 +175,7 @@ Pantheon (hotels) [14]
 
 •	Medical institution fees, pay $50.
 
-•	Gain a favor with a Senator, get out of the Gladiatorial Area for free. This card may be kept until needed or traded.
+•	Gain a favor with a Senator, get out of the Gladiatorial Arena for free. This card may be kept until needed or traded.
 
 **Property cards [18]**
 
