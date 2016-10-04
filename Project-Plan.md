@@ -15,6 +15,9 @@ Player support: One real life, non-computer generated player, with the option of
 Programming language: Java Interface: GUI
 
 
+***
+
+
 **2. Organizational Chart**
 
 Project Lead - Brittany Frampton
@@ -26,6 +29,9 @@ Architect - Nancy Planinsek, Brittany Frampton
 Coder - Nancy Planinsek, Brittany Frampton
 
 Tester - Kevin Dalton
+
+
+***
 
 
 3. Gantt Chart
@@ -47,14 +53,25 @@ Week 15: Final coding and document changes and tests
 Week 16: Project Due Monday, 12/5 (there will be no time for additional changes)
 
 
+***
+
+
 **4. Tools and Standards**
 
 Editors: Eclipse & GitHub
 
 Documentation Standards: GitHub versioning tools, commenting changes with line number in a read text document (due to multiple coders)
 
+
+***
+
+
 **5. Configuration Management Plan**
 Versioning will be completely new copies of major versions and noted changes for minor versions with comments stated what was done. Major versions will be for changes in the main functionality. Things like changes in graphic or test corrections will be minor versions. There will be a read only file for this with person's name, comments, file and the lines changed for minor and major versions. The archives for major versions will be on GitHub as whole other projects, sandbox versus production for testing will be two separate projects. File versioning example: Roman_Monopoly_2.1.1 (major.minor.set of code (1 or 2)).
+
+
+***
+
 
 **6. Weekly Status Reports**
 
