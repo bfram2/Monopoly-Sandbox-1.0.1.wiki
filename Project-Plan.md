@@ -34,7 +34,7 @@ Tester - Kevin Dalton
 ***
 
 
-3. Gantt Chart
+**3. Gantt Chart**
 
 _Basic Timeline_
 
