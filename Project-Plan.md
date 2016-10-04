@@ -1,5 +1,3 @@
-# Project Plan
-
 **1. Scope Statement**
 
 Project Premise: Roman Empire version Monopoly
