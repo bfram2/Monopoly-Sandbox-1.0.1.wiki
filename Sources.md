@@ -11,8 +11,11 @@ menu.jpg, http://www.atlasobscura.com/articles/ancient-rome-once-filled-the-colo
 
 **board.jpg**
 1. Monopoly Board, http://koaning.io/monopoly-simulations.html
+
 2. Arena: http://www.clker.com/clipart-11369.html
+
 3. Chance/Community Chest: http://www.supercoloring.com/coloring-pages/countries-cultures
+
 4. Go/Aqueducts/Arena: http://imgarcade.com/1/ancient-roman-empire-map-in-black-and-white/
 
 5. Road: http://www.rocamix.com/estabilizacion.php?l=en
