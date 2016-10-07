@@ -70,3 +70,10 @@ menu.jpg, http://www.atlasobscura.com/articles/ancient-rome-once-filled-the-colo
 
 19. https://en.wikipedia.org/wiki/Roman_Empire#Census_rank 
 
+**Tokens**
+
+senator: https://www.pinterest.com/pin/408490628678498522/
+
+women and soldiers: http://www.polyvore.com/roman_neoclassical_female_marble_statue/thing?id=67754672
+
+horse: http://www.thenagain.info/WebChron/Mediterranean/MAurelius.html
