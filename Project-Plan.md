@@ -38,7 +38,7 @@ _Basic Timeline_
 
 Week 6: Gather Requirements / Design Architecture & Design 1st set of coding / Begin Programmer's Manual & User Documentation
 
-Week 7-9: 1st set of coding & black/white box testing (simple monopoly with Roman conversion for buying, rent, and jail. once all properties are bought, it ends the game)
+Week 7-9: 1st set of coding & black/white box testing (simple monopoly with Roman conversion for buying, rent, and jail [wait three turns and pay $50]. once all properties are bought, it ends the game)
 
 Week 10: Test 1st set / Update Programmer Manual & User Documentation
 
