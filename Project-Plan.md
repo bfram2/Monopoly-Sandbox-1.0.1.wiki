@@ -38,11 +38,11 @@ _Basic Timeline_
 
 Week 6: Gather Requirements / Design Architecture & Design 1st set of coding / Begin Programmer's Manual & User Documentation
 
-Week 7-8: 1st set of coding & black/white box testing (simple monopoly with Roman conversion and computer players)
+Week 7-9: 1st set of coding & black/white box testing (simple monopoly with Roman conversion for buying, rent, and jail. once all properties are bought, it ends the game)
 
-Week 9-10: Test 1st set / Update Programmer Manual & User Documentation
+Week 10: Test 1st set / Update Programmer Manual & User Documentation
 
-Week 11-12: Design 2nd set & Code 2nd set (mortgaging, auction & multiple human players)
+Week 11-12: Design 2nd set & Code 2nd set (mortgaging, doubles, jail, houses & hotels, NO auction, & 2+ players)
 
 Week 13-14: Test 2nd set of coding / Update Programmer Manual & User Documentation
 
