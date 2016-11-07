@@ -77,3 +77,25 @@ senator: https://www.pinterest.com/pin/408490628678498522/
 women and soldiers: http://www.polyvore.com/roman_neoclassical_female_marble_statue/thing?id=67754672
 
 horse: http://www.thenagain.info/WebChron/Mediterranean/MAurelius.html
+
+**Coding Sources**
+
+http://stackoverflow.com/questions/20028272/syntax-and-logic-for-moving-player-around-game-board-array-using-do-while-loop-j
+
+http://stackoverflow.com/questions/19995998/moving-a-player-around-a-2d-monopoly-game-array
+
+http://stackoverflow.com/questions/17599674/best-way-to-move-around-a-2d-array-board-game
+
+http://stackoverflow.com/questions/36440270/monopoly-game-while-loop
+
+http://gamedev.stackexchange.com/questions/33721/im-making-a-board-game-who-should-manage-the-player-move-if-the-board-has-spec
+
+https://github.com/bfram2/de.htwg.se.monopoly/blob/master/HtwgMonopoly/src/de/htwg/monopoly/view/FieldDrawPanel.java
+
+https://github.com/peterthiemann/monopoly/blob/master/src/monopoly/viewer/VMain.java
+
+https://github.com/bfram2/Monopoly-3/blob/master/src/gui/BoardWindow.java
+
+https://github.com/bfram2/Monopoly-3/blob/master/src/gui/BoardPanel.java
+
+https://github.com/bfram2/Monopoly-Solution/blob/master/Monopoly-Instructor/src/com/aa/monopoly/StubSquareDao.java
