@@ -90,12 +90,19 @@ http://stackoverflow.com/questions/36440270/monopoly-game-while-loop
 
 http://gamedev.stackexchange.com/questions/33721/im-making-a-board-game-who-should-manage-the-player-move-if-the-board-has-spec
 
-https://github.com/bfram2/de.htwg.se.monopoly/blob/master/HtwgMonopoly/src/de/htwg/monopoly/view/FieldDrawPanel.java
+https://github.com/T1m1/de.htwg.se.monopoly
 
-https://github.com/peterthiemann/monopoly/blob/master/src/monopoly/viewer/VMain.java
+https://github.com/donmc/Monopoly-Solution
 
-https://github.com/bfram2/Monopoly-3/blob/master/src/gui/BoardWindow.java
+https://github.com/szamani20/Monopoly
 
-https://github.com/bfram2/Monopoly-3/blob/master/src/gui/BoardPanel.java
+https://github.com/gmiggan/Monopoly
 
-https://github.com/bfram2/Monopoly-Solution/blob/master/Monopoly-Instructor/src/com/aa/monopoly/StubSquareDao.java
+https://github.com/DepthDeluxe/Monopoly
+
+https://github.com/PedroFariaa/Monopoly
+
+https://github.com/jacobantoine/Monopoly
+
+https://github.com/peterthiemann/monopoly
+
